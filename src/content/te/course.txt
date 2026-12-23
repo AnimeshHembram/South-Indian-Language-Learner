@@ -1,0 +1,200 @@
+== greetings | Greetings | నమస్కారం | Greet someone, give your name and ask how they are
++ నమస్కారం = hello ; Respectful, for any time of day.
++ ధన్యవాదాలు = thank you ; Fairly formal. Many people say థాంక్స్.
++ అవును = yes
++ కాదు = no (it is not that)
++ లేదు = no (there is none)
++ సరే = okay
++ క్షమించండి = sorry, excuse me ; Formal.
++ నేను = I
++ మీరు = you (respectful) ; Use this with strangers, elders and groups. నువ్వు is for close friends and children.
++ పేరు = name
+> నా పేరు రవి = My name is Ravi
+> మీ పేరు ఏమిటి? = What is your name? ; spoken: మీ పేరేంటి?
+> మీరు ఎలా ఉన్నారు? = How are you? ; spoken: మీరు ఎలా ఉన్నారు?
+> నేను బాగున్నాను = I am well
+! There is no word for "is"
+To say that one thing is another, Telugu places the two side by side. "Nā pēru Ravi" is literally "my name Ravi".
+! Two kinds of "no"
+కాదు denies what something is: "it is not that". లేదు says that something is absent or did not happen: "there is none".
+@ Meeting someone new
+- నమస్కారం = Hello
+* నమస్కారం = Hello
+- మీ పేరు ఏమిటి? = What is your name?
+* నా పేరు రవి = My name is Ravi
+- మీరు ఎలా ఉన్నారు? = How are you?
+* నేను బాగున్నాను = I am well
+
+== family | Family | కుటుంబం | Introduce the people in your family
++ అమ్మ = mother
++ నాన్న = father
++ అన్నయ్య = elder brother
++ తమ్ముడు = younger brother
++ అక్క = elder sister
++ చెల్లి = younger sister
++ స్నేహితుడు = friend (male) ; For a woman, స్నేహితురాలు.
++ ఇల్లు = house
++ ఇది = this
++ అది = that
+> ఇది మా ఇల్లు = This is our house ; People usually say మా (our) for home and family, even when speaking only for themselves.
+> ఆయన మా నాన్న = He is my father ; Literally "our father". ఆయన is the respectful "he".
+> ఆమె మా అమ్మ = She is my mother
+> ఇతను ఎవరు? = Who is this man?
+! "Our" mother, not "my" mother
+For family and home, Telugu prefers మా, "our". నా అమ్మ is understood, but మా అమ్మ sounds natural.
+! Near, far and which
+ఇ points to something near, అ to something far, and ఎ asks. So ఇది is this, అది is that, ఏది is which. ఇక్కడ is here, అక్కడ is there, ఎక్కడ is where.
+
+== food | Food and drink | భోజనం | Ask for what you want and refuse politely
++ అన్నం = cooked rice ; Also used for a meal.
++ నీళ్ళు = water ; Always plural in form. Also written నీళ్లు.
++ పాలు = milk ; Always plural in form.
++ పండు = fruit
++ కాఫీ = coffee
++ దోశ = dosa
++ ఉప్పు = salt
++ కావాలి = want, need
++ వద్దు = do not want
++ తిను = eat
++ తాగు = drink
+> నాకు నీళ్ళు కావాలి = I want water
+> నాకు కాఫీ వద్దు = I do not want coffee
+> నేను అన్నం తింటాను = I eat rice ; Also "I will eat rice".
+> మీరు అన్నం తింటారా? = Do you eat rice? ; Also "Will you eat rice?"
+! Wanting happens "to me"
+With కావాలి the person who wants takes the ending -కు or -కి, meaning "to". నేను (I) becomes నాకు (to me).
+! The verb comes last
+The normal order is subject, object, verb: I, rice, eat. Lengthen the last vowel to -ఆ to ask a yes-or-no question: తింటారు, తింటారా.
+@ At a food stall
+- మీకు ఏం కావాలి? = What do you want?
+* నాకు దోశ కావాలి = I want dosa
+- కాఫీ కావాలా? = Do you want coffee?
+* నాకు కాఫీ వద్దు = I do not want coffee
+- సరే = Okay
+* ధన్యవాదాలు = Thank you
+
+== numbers | Numbers and prices | అంకెలు | Count to ten and ask what something costs
++ ఒకటి = one
++ రెండు = two
++ మూడు = three
++ నాలుగు = four
++ ఐదు = five
++ ఆరు = six
++ ఏడు = seven
++ ఎనిమిది = eight
++ తొమ్మిది = nine
++ పది = ten
+> ఇది ఎంత? = How much is this?
+> ఇది పది రూపాయలు = This is ten rupees
+> నాకు రెండు దోశలు కావాలి = I want two dosas
+> నాకు మూడు పండ్లు కావాలి = I want three fruits ; పండు becomes పండ్లు or పళ్ళు in the plural.
+> నాకు ఇద్దరు అన్నయ్యలు ఉన్నారు = I have two elder brothers
+! Making plurals
+Most words add -లు: దోశ, దోశలు. Some change shape first: పండు, పండ్లు.
+! Counting people is different
+రెండు counts things. For people, say ఇద్దరు (two people), ముగ్గురు (three people), నలుగురు (four people).
+
+== daily | Everyday actions | రోజూ | Say what you do and where you are going
++ రా = come
++ వెళ్ళు = go ; Also written వెళ్లు.
++ చదువు = read, study
++ రాయి = write ; Also means stone.
++ మాట్లాడు = speak
++ చూడు = see, look
++ పడుకో = sleep, lie down
++ పని = work
++ రోజూ = every day
+> నేను తెలుగు చదువుతున్నాను = I am studying Telugu
+> నేను రోజూ అన్నం తింటాను = I eat rice every day
+~ రోజూ నేను అన్నం తింటాను
+> ఆమె మాట్లాడుతోంది = She is speaking ; With more respect: ఆమె మాట్లాడుతున్నారు.
+> మీరు ఎక్కడికి వెళ్తున్నారు? = Where are you going? ; spoken: మీరు ఎక్కడికి వెళ్తున్నారు?
+> నేను పనికి వెళ్తున్నాను = I am going to work
+! Right now or as a habit
+-తున్నా- is happening now: తింటున్నాను, I am eating. -తా- is a habit or the future: తింటాను, I eat or I will eat.
+! The verb tells you who
+-ను is I, -రు is you or they, -డు is he, and -ది or -ంది is she or it. Because of this, the word for "I" or "you" is often dropped.
+
+== places | Places and directions | ప్రదేశాలు | Ask where something is and say where you are
++ దుకాణం = shop ; People also say షాపు.
++ బడి = school ; People also say స్కూలు.
++ ఆసుపత్రి = hospital
++ స్టేషన్ = station
++ దారి = way, road
++ ఎక్కడ = where
++ ఇక్కడ = here
++ అక్కడ = there
++ ఎడమ = left
++ కుడి = right
+> దుకాణం ఎక్కడ ఉంది? = Where is the shop?
+> బడి అక్కడ ఉంది = The school is there
+> రైల్వే స్టేషన్ ఎక్కడ ఉంది? = Where is the railway station?
+> నేను దుకాణానికి వెళ్తున్నాను = I am going to the shop
+> నేను విజయవాడలో ఉన్నాను = I am in Vijayawada
+! Endings instead of "to", "in" and "from"
+Telugu puts these meanings on the end of the noun. -కి or -కు is to, -లో is in, -నుండి is from. Words ending in -ం change first: దుకాణం, దుకాణానికి.
+! Being somewhere uses ఉండు
+Two nouns need no "is", but a location does. Use ఉంది for a thing and ఉన్నాను for yourself.
+@ Finding the station
+* క్షమించండి = Excuse me
+- చెప్పండి = Yes, tell me
+* రైల్వే స్టేషన్ ఎక్కడ ఉంది? = Where is the railway station?
+- అక్కడ ఉంది = It is there
+* ధన్యవాదాలు = Thank you
+
+== time | Time and tense | సమయం | Talk about yesterday, today and tomorrow
++ ఈరోజు = today
++ నిన్న = yesterday
++ రేపు = tomorrow
++ ఇప్పుడు = now
++ ఉదయం = morning
++ సాయంత్రం = evening
++ రాత్రి = night
++ రోజు = day
++ గంట = hour ; Also means bell.
++ ఎప్పుడు = when
+> నేను నిన్న అన్నం తిన్నాను = I ate rice yesterday
+~ నిన్న నేను అన్నం తిన్నాను
+> నేను రేపు వస్తాను = I will come tomorrow
+~ రేపు నేను వస్తాను
+> మీరు ఎప్పుడు వస్తారు? = When will you come?
+> ఇప్పుడు సమయం ఎంత? = What time is it now? ; spoken: ఇప్పుడు టైం ఎంత?
+> నేను నిన్న దుకాణానికి వెళ్ళాను = I went to the shop yesterday
+~ నిన్న నేను దుకాణానికి వెళ్ళాను
+! The future looks like the habit
+Telugu uses one form for "I come" as a habit and "I will come". A time word such as రేపు makes it clear: నేను రేపు వస్తాను.
+! The past
+The past drops the -తా-: తింటాను, I eat, becomes తిన్నాను, I ate. The ending for the person stays the same.
+
+== likes | Likes, reasons and "not" | ఇష్టం | Say what you like, what you know and what you did not do
++ ఎందుకు = why
++ ఎందుకంటే = because
++ తెలుసు = know
++ తెలియదు = do not know
++ అర్థమైంది = understood
++ ఇష్టం = like
++ కానీ = but
++ కొంచెం = a little
++ బాగా = well
+> నాకు కొంచెం తెలుగు తెలుసు = I know a little Telugu
+~ నాకు తెలుగు కొంచెం తెలుసు
+> నాకు అర్థం కాలేదు = I did not understand
+> నేను అన్నం తినను = I do not eat rice ; Also "I will not eat rice".
+> నేను నిన్న అన్నం తినలేదు = I did not eat rice yesterday
+~ నిన్న నేను అన్నం తినలేదు
+> మీరు ఎందుకు తినలేదు? = Why did you not eat?
+> నాకు కాఫీ ఇష్టం, కానీ పాలు ఇష్టం లేదు = I like coffee, but I do not like milk
+! Two ways to say "not"
+For habits and the future the verb itself turns negative and still shows the person: తినను, I do not eat. For the past add -లేదు, which never changes: తినలేదు, did not eat.
+! Knowing and liking
+Like కావాలి, these happen "to me", so begin with నాకు, not నేను.
+# Ravi's day | రవి
+- నా పేరు రవి. = My name is Ravi.
+- నేను విజయవాడలో ఉన్నాను. = I am in Vijayawada.
+- నేను రోజూ పనికి వెళ్తాను. = I go to work every day.
+- నాకు కాఫీ ఇష్టం, కానీ పాలు ఇష్టం లేదు. = I like coffee, but I do not like milk.
+- నేను నిన్న దోశ తిన్నాను. = I ate dosa yesterday.
+? Where is Ravi? = In Vijayawada | At school | In a hospital
+? What does he do every day? = Goes to work | Drinks milk | Goes to school
+? What does he not like? = Milk | Coffee | Dosa
+? When did he eat dosa? = Yesterday | Today | Every day

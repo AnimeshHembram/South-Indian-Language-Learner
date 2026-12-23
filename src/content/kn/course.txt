@@ -1,0 +1,201 @@
+== greetings | Greetings | ನಮಸ್ಕಾರ | Greet someone, give your name and ask how they are
++ ನಮಸ್ಕಾರ = hello ; Respectful, for any time of day.
++ ಧನ್ಯವಾದಗಳು = thank you ; Fairly formal. Many people say ಥ್ಯಾಂಕ್ಸ್.
++ ಹೌದು = yes
++ ಅಲ್ಲ = no (it is not that)
++ ಇಲ್ಲ = no (there is none)
++ ಸರಿ = okay
++ ಕ್ಷಮಿಸಿ = sorry, excuse me
++ ನಾನು = I
++ ನೀವು = you (respectful) ; Use this with strangers, elders and groups. ನೀನು is for close friends and children.
++ ಹೆಸರು = name
+> ನನ್ನ ಹೆಸರು ರವಿ = My name is Ravi
+> ನಿಮ್ಮ ಹೆಸರು ಏನು? = What is your name? ; spoken: ನಿಮ್ಮ ಹೆಸರೇನು?
+> ನೀವು ಹೇಗಿದ್ದೀರಿ? = How are you? ; spoken: ಹೇಗಿದ್ದೀರಾ?
+> ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ = I am well ; spoken: ಚೆನ್ನಾಗಿದ್ದೀನಿ
+! There is no word for "is"
+To say that one thing is another, Kannada places the two side by side. "Nanna hesaru Ravi" is literally "my name Ravi".
+! Two kinds of "no"
+ಅಲ್ಲ denies what something is: "it is not that". ಇಲ್ಲ says that something is absent or did not happen: "there is none".
+@ Meeting someone new
+- ನಮಸ್ಕಾರ = Hello
+* ನಮಸ್ಕಾರ = Hello
+- ನಿಮ್ಮ ಹೆಸರು ಏನು? = What is your name?
+* ನನ್ನ ಹೆಸರು ರವಿ = My name is Ravi
+- ನೀವು ಹೇಗಿದ್ದೀರಿ? = How are you?
+* ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ = I am well
+
+== family | Family | ಕುಟುಂಬ | Introduce the people in your family
++ ಅಮ್ಮ = mother
++ ಅಪ್ಪ = father
++ ಅಣ್ಣ = elder brother
++ ತಮ್ಮ = younger brother
++ ಅಕ್ಕ = elder sister
++ ತಂಗಿ = younger sister
++ ಸ್ನೇಹಿತ = friend (male) ; For a woman, ಸ್ನೇಹಿತೆ.
++ ಮನೆ = house
++ ಇದು = this
++ ಅದು = that
+> ಇದು ನನ್ನ ಮನೆ = This is my house
+> ಅವರು ನನ್ನ ಅಪ್ಪ = He is my father ; ಅವರು is the respectful "he" or "she", and also "they".
+> ಅವಳು ನನ್ನ ತಂಗಿ = She is my younger sister ; ಅವಳು is for someone younger or very close.
+> ಇವರು ಯಾರು? = Who is this person?
+! Near, far and which
+ಇ points to something near, ಅ to something far, and ಯಾ or ಎ asks. So ಇದು is this, ಅದು is that, ಯಾವುದು is which. ಇಲ್ಲಿ is here, ಅಲ್ಲಿ is there, ಎಲ್ಲಿ is where.
+! Older or younger
+In everyday Kannada you say whether a brother or sister is older or younger than you. ಅಣ್ಣ and ಅಕ್ಕ are also polite ways to address people a little older than you.
+
+== food | Food and drink | ಊಟ | Ask for what you want and refuse politely
++ ಅನ್ನ = cooked rice
++ ನೀರು = water
++ ಹಾಲು = milk
++ ಹಣ್ಣು = fruit
++ ಕಾಫಿ = coffee
++ ದೋಸೆ = dosa
++ ಉಪ್ಪು = salt
++ ಬೇಕು = want, need
++ ಬೇಡ = do not want
++ ತಿನ್ನು = eat ; For having a full meal, people say ಊಟ ಮಾಡು.
++ ಕುಡಿ = drink
+> ನನಗೆ ನೀರು ಬೇಕು = I want water ; spoken: ನಂಗೆ ನೀರು ಬೇಕು
+> ನನಗೆ ಕಾಫಿ ಬೇಡ = I do not want coffee ; spoken: ನಂಗೆ ಕಾಫಿ ಬೇಡ
+> ನಾನು ಅನ್ನ ತಿನ್ನುತ್ತೇನೆ = I eat rice ; Also "I will eat rice". spoken: ನಾನು ಅನ್ನ ತಿಂತೀನಿ
+> ನೀವು ಅನ್ನ ತಿನ್ನುತ್ತೀರಾ? = Do you eat rice? ; spoken: ನೀವು ಅನ್ನ ತಿಂತೀರಾ?
+! Wanting happens "to me"
+With ಬೇಕು the person who wants takes the ending -ಗೆ, meaning "to". ನಾನು (I) becomes ನನಗೆ (to me).
+! The verb comes last
+The normal order is subject, object, verb: I, rice, eat. End with -ಆ to ask a yes-or-no question: ತಿನ್ನುತ್ತೀರಿ, ತಿನ್ನುತ್ತೀರಾ.
+@ At a food stall
+- ನಿಮಗೆ ಏನು ಬೇಕು? = What do you want?
+* ನನಗೆ ದೋಸೆ ಬೇಕು = I want dosa
+- ಕಾಫಿ ಬೇಕಾ? = Do you want coffee?
+* ನನಗೆ ಕಾಫಿ ಬೇಡ = I do not want coffee
+- ಸರಿ = Okay
+* ಧನ್ಯವಾದಗಳು = Thank you
+
+== numbers | Numbers and prices | ಸಂಖ್ಯೆಗಳು | Count to ten and ask what something costs
++ ಒಂದು = one
++ ಎರಡು = two
++ ಮೂರು = three
++ ನಾಲ್ಕು = four
++ ಐದು = five
++ ಆರು = six
++ ಏಳು = seven
++ ಎಂಟು = eight
++ ಒಂಬತ್ತು = nine
++ ಹತ್ತು = ten
+> ಇದು ಎಷ್ಟು? = How much is this? ; spoken: ಇದೆಷ್ಟು?
+> ಇದು ಹತ್ತು ರೂಪಾಯಿ = This is ten rupees
+> ನನಗೆ ಎರಡು ದೋಸೆ ಬೇಕು = I want two dosas
+> ನನಗೆ ಮೂರು ಹಣ್ಣು ಬೇಕು = I want three fruits
+> ನನಗೆ ಇಬ್ಬರು ಅಕ್ಕಂದಿರು ಇದ್ದಾರೆ = I have two elder sisters
+! Making plurals
+Things add -ಗಳು: ಮನೆ, ಮನೆಗಳು. After a number people often leave it off: ಎರಡು ದೋಸೆ. Family words have their own plural: ಅಕ್ಕ, ಅಕ್ಕಂದಿರು.
+! Counting people is different
+ಎರಡು counts things. For people, say ಇಬ್ಬರು (two people), ಮೂವರು (three people), ನಾಲ್ವರು (four people).
+
+== daily | Everyday actions | ಪ್ರತಿದಿನ | Say what you do and where you are going
++ ಬಾ = come
++ ಹೋಗು = go
++ ಕಲಿ = learn
++ ಓದು = read
++ ಬರೆ = write
++ ಮಾತನಾಡು = speak ; spoken: ಮಾತಾಡು
++ ನೋಡು = see, look
++ ಮಲಗು = sleep, lie down
++ ಕೆಲಸ = work
++ ಪ್ರತಿದಿನ = every day ; spoken: ದಿನಾ
+> ನಾನು ಕನ್ನಡ ಕಲಿಯುತ್ತಿದ್ದೇನೆ = I am learning Kannada ; spoken: ನಾನು ಕನ್ನಡ ಕಲೀತಿದ್ದೀನಿ
+> ನಾನು ಪ್ರತಿದಿನ ಅನ್ನ ತಿನ್ನುತ್ತೇನೆ = I eat rice every day
+~ ಪ್ರತಿದಿನ ನಾನು ಅನ್ನ ತಿನ್ನುತ್ತೇನೆ
+> ಅವಳು ಮಾತನಾಡುತ್ತಾಳೆ = She speaks
+> ನೀವು ಎಲ್ಲಿಗೆ ಹೋಗುತ್ತಿದ್ದೀರಿ? = Where are you going? ; spoken: ನೀವು ಎಲ್ಲಿಗೆ ಹೋಗ್ತಿದ್ದೀರಾ?
+> ನಾನು ಕೆಲಸಕ್ಕೆ ಹೋಗುತ್ತಿದ್ದೇನೆ = I am going to work ; spoken: ನಾನು ಕೆಲಸಕ್ಕೆ ಹೋಗ್ತಿದ್ದೀನಿ
+! Right now or as a habit
+-ುತ್ತಿದ್ದೇನೆ is happening now: ಹೋಗುತ್ತಿದ್ದೇನೆ, I am going. -ುತ್ತೇನೆ is a habit or the future: ಹೋಗುತ್ತೇನೆ, I go or I will go.
+! The verb tells you who
+-ಏನೆ is I, -ಈರಿ is you, -ಆಳೆ is she, -ಆನೆ is he, -ಆರೆ is they, or he or she with respect. Because of this, the word for "I" or "you" is often dropped.
+
+== places | Places and directions | ಸ್ಥಳಗಳು | Ask where something is and say where you are
++ ಅಂಗಡಿ = shop
++ ಶಾಲೆ = school
++ ಆಸ್ಪತ್ರೆ = hospital
++ ನಿಲ್ದಾಣ = station, stop
++ ರಸ್ತೆ = road
++ ಎಲ್ಲಿ = where
++ ಇಲ್ಲಿ = here
++ ಅಲ್ಲಿ = there
++ ಎಡ = left
++ ಬಲ = right
+> ಅಂಗಡಿ ಎಲ್ಲಿದೆ? = Where is the shop?
+> ಶಾಲೆ ಅಲ್ಲಿದೆ = The school is there
+> ರೈಲು ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ? = Where is the railway station? ; spoken: ರೈಲ್ವೆ ಸ್ಟೇಷನ್ ಎಲ್ಲಿದೆ?
+> ನಾನು ಅಂಗಡಿಗೆ ಹೋಗುತ್ತಿದ್ದೇನೆ = I am going to the shop ; spoken: ನಾನು ಅಂಗಡಿಗೆ ಹೋಗ್ತಿದ್ದೀನಿ
+> ನಾನು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಇದ್ದೇನೆ = I am in Bengaluru ; spoken: ನಾನು ಬೆಂಗಳೂರಲ್ಲಿ ಇದ್ದೀನಿ
+! Endings instead of "to", "in" and "from"
+Kannada puts these meanings on the end of the noun. -ಗೆ or -ಕ್ಕೆ is to: ಅಂಗಡಿಗೆ, ಕೆಲಸಕ್ಕೆ. -ಅಲ್ಲಿ is in: ಬೆಂಗಳೂರಿನಲ್ಲಿ. -ಇಂದ is from: ಬೆಂಗಳೂರಿನಿಂದ.
+! Where and is, joined
+ಎಲ್ಲಿ (where) and ಇದೆ (is) join to make ಎಲ್ಲಿದೆ. In the same way ಅಲ್ಲಿ and ಇದೆ make ಅಲ್ಲಿದೆ.
+@ Finding the station
+* ಕ್ಷಮಿಸಿ = Excuse me
+- ಹೇಳಿ = Yes, tell me
+* ರೈಲು ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ? = Where is the railway station?
+- ಅಲ್ಲಿದೆ = It is there
+* ಧನ್ಯವಾದಗಳು = Thank you
+
+== time | Time and tense | ಸಮಯ | Talk about yesterday, today and tomorrow
++ ಇಂದು = today ; spoken: ಇವತ್ತು
++ ನಿನ್ನೆ = yesterday
++ ನಾಳೆ = tomorrow
++ ಈಗ = now
++ ಬೆಳಿಗ್ಗೆ = morning
++ ಸಂಜೆ = evening
++ ರಾತ್ರಿ = night
++ ದಿನ = day
++ ಗಂಟೆ = hour, o'clock ; Also means bell.
++ ಯಾವಾಗ = when
+> ನಾನು ನಿನ್ನೆ ಅನ್ನ ತಿಂದೆ = I ate rice yesterday
+~ ನಿನ್ನೆ ನಾನು ಅನ್ನ ತಿಂದೆ
+> ನಾನು ನಾಳೆ ಬರುತ್ತೇನೆ = I will come tomorrow ; spoken: ನಾನು ನಾಳೆ ಬರ್ತೀನಿ
+~ ನಾಳೆ ನಾನು ಬರುತ್ತೇನೆ
+> ನೀವು ಯಾವಾಗ ಬರುತ್ತೀರಿ? = When will you come? ; spoken: ನೀವು ಯಾವಾಗ ಬರ್ತೀರಾ?
+> ಈಗ ಗಂಟೆ ಎಷ್ಟು? = What time is it now?
+> ನಾನು ನಿನ್ನೆ ಅಂಗಡಿಗೆ ಹೋದೆ = I went to the shop yesterday
+~ ನಿನ್ನೆ ನಾನು ಅಂಗಡಿಗೆ ಹೋದೆ
+! The future looks like the habit
+Everyday Kannada uses one form for "I come" as a habit and "I will come". A time word such as ನಾಳೆ makes it clear.
+! The past
+For "I", the past ends in a short -ಎ: ತಿಂದೆ I ate, ಹೋದೆ I went, ಬಂದೆ I came. The stem often changes, so learn the past with each verb.
+
+== likes | Likes, reasons and "not" | ಇಷ್ಟ | Say what you like, what you know and what you did not do
++ ಯಾಕೆ = why ; In formal writing, ಏಕೆ.
++ ಯಾಕೆಂದರೆ = because ; spoken: ಯಾಕಂದ್ರೆ
++ ಗೊತ್ತು = know
++ ಗೊತ್ತಿಲ್ಲ = do not know
++ ಅರ್ಥವಾಯಿತು = understood ; spoken: ಅರ್ಥ ಆಯ್ತು
++ ಇಷ್ಟ = like
++ ಆದರೆ = but
++ ಸ್ವಲ್ಪ = a little
++ ಚೆನ್ನಾಗಿ = well
+> ನನಗೆ ಸ್ವಲ್ಪ ಕನ್ನಡ ಗೊತ್ತು = I know a little Kannada ; To say you can speak it, use ಬರುತ್ತದೆ: ನನಗೆ ಸ್ವಲ್ಪ ಕನ್ನಡ ಬರುತ್ತದೆ.
+~ ನನಗೆ ಕನ್ನಡ ಸ್ವಲ್ಪ ಗೊತ್ತು
+> ನನಗೆ ಅರ್ಥವಾಗಲಿಲ್ಲ = I did not understand ; spoken: ನಂಗೆ ಅರ್ಥ ಆಗ್ಲಿಲ್ಲ
+> ನಾನು ಅನ್ನ ತಿನ್ನುವುದಿಲ್ಲ = I do not eat rice ; Also "I will not eat rice". spoken: ನಾನು ಅನ್ನ ತಿನ್ನಲ್ಲ
+> ನಾನು ನಿನ್ನೆ ಅನ್ನ ತಿನ್ನಲಿಲ್ಲ = I did not eat rice yesterday
+~ ನಿನ್ನೆ ನಾನು ಅನ್ನ ತಿನ್ನಲಿಲ್ಲ
+> ನೀವು ಯಾಕೆ ತಿನ್ನಲಿಲ್ಲ? = Why did you not eat?
+> ನನಗೆ ಕಾಫಿ ಇಷ್ಟ, ಆದರೆ ಹಾಲು ಇಷ್ಟ ಇಲ್ಲ = I like coffee, but I do not like milk
+! Two ways to say "not"
+For habits and the future use -ುವುದಿಲ್ಲ: ತಿನ್ನುವುದಿಲ್ಲ, do not eat. For the past use -ಲಿಲ್ಲ: ತಿನ್ನಲಿಲ್ಲ, did not eat. Neither changes with the person.
+! Knowing and liking
+Like ಬೇಕು, these happen "to me", so begin with ನನಗೆ, not ನಾನು.
+# Ravi's day | ರವಿ
+- ನನ್ನ ಹೆಸರು ರವಿ. = My name is Ravi.
+- ನಾನು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಇದ್ದೇನೆ. = I am in Bengaluru.
+- ನಾನು ಪ್ರತಿದಿನ ಕೆಲಸಕ್ಕೆ ಹೋಗುತ್ತೇನೆ. = I go to work every day.
+- ನನಗೆ ಕಾಫಿ ಇಷ್ಟ, ಆದರೆ ಹಾಲು ಇಷ್ಟ ಇಲ್ಲ. = I like coffee, but I do not like milk.
+- ನಾನು ನಿನ್ನೆ ದೋಸೆ ತಿಂದೆ. = I ate dosa yesterday.
+? Where is Ravi? = In Bengaluru | At school | In a hospital
+? What does he do every day? = Goes to work | Drinks milk | Goes to school
+? What does he not like? = Milk | Coffee | Dosa
+? When did he eat dosa? = Yesterday | Today | Every day

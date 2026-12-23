@@ -1,0 +1,191 @@
+== greetings | Greetings | வணக்கம் | Greet someone, give your name and ask how they are
++ வணக்கம் = hello ; A respectful greeting for any time of day.
++ நன்றி = thank you
++ ஆமாம் = yes
++ இல்லை = no ; Also means "is not" and "there is not". spoken: இல்ல
++ சரி = okay
++ மன்னிக்கவும் = sorry, excuse me ; Formal.
++ நான் = I
++ நீங்கள் = you (respectful) ; Use this with strangers, elders and groups. நீ is only for close friends and children. spoken: நீங்க
++ பெயர் = name ; spoken: பேரு
++ என்ன = what
+> என் பெயர் ரவி = My name is Ravi ; spoken: என் பேரு ரவி
+> உங்கள் பெயர் என்ன? = What is your name? ; spoken: உங்க பேரு என்ன?
+> நீங்கள் எப்படி இருக்கிறீர்கள்? = How are you? ; spoken: நீங்க எப்படி இருக்கீங்க?
+> நான் நன்றாக இருக்கிறேன் = I am well ; spoken: நான் நல்லா இருக்கேன்
+! There is no word for "is"
+To say that one thing is another, Tamil places the two side by side. "En peyar Ravi" is literally "my name Ravi".
+! Written Tamil and spoken Tamil
+Books, news and signs use a formal Tamil. Conversation uses shorter forms. This course teaches the written form first and shows the everyday spoken form beside it. Learn to read the first and expect to hear the second.
+@ Meeting someone new
+- வணக்கம் = Hello
+* வணக்கம் = Hello
+- உங்கள் பெயர் என்ன? = What is your name?
+* என் பெயர் ரவி = My name is Ravi
+- நீங்கள் எப்படி இருக்கிறீர்கள்? = How are you?
+* நான் நன்றாக இருக்கிறேன் = I am well
+
+== family | Family | குடும்பம் | Introduce the people in your family
++ அம்மா = mother
++ அப்பா = father
++ அண்ணன் = elder brother
++ தம்பி = younger brother
++ அக்கா = elder sister
++ தங்கை = younger sister ; spoken: தங்கச்சி
++ நண்பர் = friend
++ வீடு = house
++ இது = this
++ அது = that
+> இது என் வீடு = This is my house
+> அவர் என் அப்பா = He is my father ; அவர் is the respectful "he" or "she".
+> அவள் என் தங்கை = She is my younger sister ; அவள் is for someone younger or very close.
+> இவர் யார்? = Who is this person? ; spoken: இவரு யாரு?
+! Near, far and which
+Three first letters do a lot of work. இ points to something near, அ to something far, and எ asks. So இது is this, அது is that, எது is which. இங்கே is here, அங்கே is there, எங்கே is where.
+! Older or younger
+Tamil has no plain word for brother or sister in everyday speech. You always say whether the person is older or younger than you.
+
+== food | Food and drink | உணவு | Ask for what you want and refuse politely
++ சோறு = cooked rice
++ தண்ணீர் = water ; spoken: தண்ணி
++ பால் = milk
++ பழம் = fruit
++ காபி = coffee
++ தோசை = dosa ; spoken: தோச
++ உப்பு = salt
++ வேண்டும் = want, need ; spoken: வேணும்
++ வேண்டாம் = do not want ; spoken: வேணாம்
++ சாப்பிடு = eat
+> எனக்கு தண்ணீர் வேண்டும் = I want water ; Careful writing adds a linking letter: எனக்குத் தண்ணீர் வேண்டும். spoken: எனக்கு தண்ணி வேணும்
+> எனக்கு காபி வேண்டாம் = I do not want coffee ; spoken: எனக்கு காபி வேணாம்
+> நான் சோறு சாப்பிடுகிறேன் = I am eating rice ; Also "I eat rice". spoken: நான் சோறு சாப்பிடுறேன்
+> நீங்கள் சோறு சாப்பிடுகிறீர்களா? = Do you eat rice? ; spoken: நீங்க சோறு சாப்பிடுறீங்களா?
+! Wanting happens "to me"
+With வேண்டும் the person who wants takes the ending -க்கு, meaning "to". நான் (I) becomes எனக்கு (to me). "Enakku taṇṇīr vēṇḍum" is literally "to me water is needed".
+! The verb comes last
+The normal order is subject, object, verb: I, rice, eat. Add -ஆ to the last word to turn a statement into a yes-or-no question.
+@ At a food stall
+- உங்களுக்கு என்ன வேண்டும்? = What do you want?
+* எனக்கு தோசை வேண்டும் = I want dosa
+- காபி வேண்டுமா? = Do you want coffee?
+* எனக்கு காபி வேண்டாம் = I do not want coffee
+- சரி = Okay
+* நன்றி = Thank you
+
+== numbers | Numbers and prices | எண்கள் | Count to ten and ask what something costs
++ ஒன்று = one ; spoken: ஒண்ணு
++ இரண்டு = two ; spoken: ரெண்டு
++ மூன்று = three ; spoken: மூணு
++ நான்கு = four ; spoken: நாலு
++ ஐந்து = five ; spoken: அஞ்சு
++ ஆறு = six
++ ஏழு = seven
++ எட்டு = eight
++ ஒன்பது = nine ; spoken: ஒம்பது
++ பத்து = ten
+> இது எவ்வளவு? = How much is this? ; spoken: இது எவ்ளோ?
+> இது பத்து ரூபாய் = This is ten rupees ; spoken: இது பத்து ரூபா
+> எனக்கு இரண்டு தோசை வேண்டும் = I want two dosas ; spoken: எனக்கு ரெண்டு தோச வேணும்
+> எனக்கு மூன்று பழங்கள் வேண்டும் = I want three fruits
+! Making plurals
+Add -கள் for more than one: வீடு, வீடுகள். Words ending in -ம் change to -ங்கள்: பழம், பழங்கள். After a number people often leave the plural off.
+
+== daily | Everyday actions | தினமும் | Say what you do and where you are going
++ வா = come
++ போ = go
++ படி = read, study
++ எழுது = write
++ பேசு = speak
++ பார் = see, look ; spoken: பாரு
++ தூங்கு = sleep
++ வேலை = work ; spoken: வேல
++ தினமும் = every day
+> நான் தமிழ் படிக்கிறேன் = I am studying Tamil ; spoken: நான் தமிழ் படிக்கிறேன்
+> நான் தினமும் சோறு சாப்பிடுகிறேன் = I eat rice every day
+~ தினமும் நான் சோறு சாப்பிடுகிறேன்
+> அவள் பேசுகிறாள் = She is speaking ; spoken: அவ பேசுறா
+> நீங்கள் எங்கே போகிறீர்கள்? = Where are you going? ; spoken: நீங்க எங்க போறீங்க?
+> நான் வேலைக்குப் போகிறேன் = I am going to work ; spoken: நான் வேலைக்கு போறேன்
+! The verb tells you who
+The end of the verb changes with the person. பேசுகிறேன் is I speak, பேசுகிறீர்கள் is you speak, பேசுகிறாள் is she speaks, பேசுகிறான் is he speaks, பேசுகிறார் is he or she speaks, with respect. Because of this, the word for "I" or "you" can be dropped.
+! Present tense
+The middle piece -கிறு- or -க்கிறு- marks the present. It covers both "I speak" and "I am speaking".
+
+== places | Places and directions | இடங்கள் | Ask where something is and say where you are
++ கடை = shop ; spoken: கட
++ பள்ளி = school
++ மருத்துவமனை = hospital ; People often say ஆஸ்பத்திரி.
++ நிலையம் = station
++ சாலை = road
++ எங்கே = where ; spoken: எங்க
++ இங்கே = here ; spoken: இங்க
++ அங்கே = there ; spoken: அங்க
++ இடது = left
++ வலது = right
+> கடை எங்கே இருக்கிறது? = Where is the shop? ; spoken: கட எங்க இருக்கு?
+> பள்ளி அங்கே இருக்கிறது = The school is there ; spoken: பள்ளி அங்க இருக்கு
+> ரயில் நிலையம் எங்கே இருக்கிறது? = Where is the railway station? ; spoken: ரயில்வே ஸ்டேஷன் எங்க இருக்கு?
+> நான் கடைக்குப் போகிறேன் = I am going to the shop ; spoken: நான் கடைக்கு போறேன்
+> நான் சென்னையில் இருக்கிறேன் = I am in Chennai ; spoken: நான் சென்னைல இருக்கேன்
+! Endings instead of "to", "in" and "from"
+Tamil puts these meanings on the end of the noun. -க்கு is to: கடைக்கு. -இல் is in or at: சென்னையில். -இலிருந்து is from: சென்னையிலிருந்து.
+! Being somewhere uses இரு
+Two nouns need no "is", but a location does. Use இருக்கிறது for things and இருக்கிறேன் for yourself.
+@ Finding the station
+* மன்னிக்கவும் = Excuse me
+- சொல்லுங்கள் = Yes, tell me
+* ரயில் நிலையம் எங்கே இருக்கிறது? = Where is the railway station?
+- அங்கே இருக்கிறது = It is there
+* நன்றி = Thank you
+
+== time | Time and tense | நேரம் | Talk about yesterday, today and tomorrow
++ இன்று = today ; spoken: இன்னைக்கு
++ நேற்று = yesterday ; spoken: நேத்து
++ நாளை = tomorrow ; spoken: நாளைக்கு
++ இப்போது = now ; spoken: இப்ப
++ காலை = morning
++ மாலை = evening ; spoken: சாயங்காலம்
++ இரவு = night ; spoken: ராத்திரி
++ நாள் = day
++ மணி = hour, o'clock ; Also means bell.
++ எப்போது = when ; spoken: எப்ப
+> நான் நேற்று சோறு சாப்பிட்டேன் = I ate rice yesterday ; spoken: நான் நேத்து சோறு சாப்பிட்டேன்
+~ நேற்று நான் சோறு சாப்பிட்டேன்
+> நான் நாளை வருவேன் = I will come tomorrow ; spoken: நான் நாளைக்கு வருவேன்
+~ நாளை நான் வருவேன்
+> நீங்கள் எப்போது வருவீர்கள்? = When will you come? ; spoken: நீங்க எப்ப வருவீங்க?
+> இப்போது மணி என்ன? = What time is it now? ; spoken: இப்ப மணி என்ன?
+> நான் நேற்று கடைக்குப் போனேன் = I went to the shop yesterday ; spoken: நான் நேத்து கடைக்கு போனேன்
+~ நேற்று நான் கடைக்குப் போனேன்
+! Three tenses, one set of endings
+The ending for "I" is -ஏன் every time. Only the middle changes: சாப்பிடுகிறேன் I eat, சாப்பிட்டேன் I ate, சாப்பிடுவேன் I will eat.
+
+== likes | Likes, reasons and "not" | பிடிக்கும் | Say what you like, what you know and what you did not do
++ ஏன் = why
++ ஏனென்றால் = because ; spoken: ஏன்னா
++ தெரியும் = know
++ தெரியாது = do not know
++ புரிகிறது = understand ; Literally "it is clear". spoken: புரியுது
++ பிடிக்கும் = like
++ பிடிக்காது = do not like
++ ஆனால் = but ; spoken: ஆனா
++ கொஞ்சம் = a little
+> எனக்கு கொஞ்சம் தமிழ் தெரியும் = I know a little Tamil
+> எனக்கு புரியவில்லை = I do not understand ; spoken: எனக்கு புரியல
+> நான் சோறு சாப்பிடவில்லை = I did not eat rice ; Also "I am not eating rice". spoken: நான் சோறு சாப்பிடல
+> நீங்கள் ஏன் சாப்பிடவில்லை? = Why did you not eat? ; spoken: நீங்க ஏன் சாப்பிடல?
+> எனக்கு காபி பிடிக்கும், ஆனால் பால் பிடிக்காது = I like coffee, but I do not like milk
+! Saying "not"
+Put -வில்லை on the short form of the verb: சாப்பிட, சாப்பிடவில்லை. It is the same for every person, and it covers both "did not" and "am not".
+! Knowing, liking and understanding
+Like வேண்டும், these happen "to me", so begin with எனக்கு, not நான்.
+# Ravi's day | ரவி
+- என் பெயர் ரவி. = My name is Ravi.
+- நான் சென்னையில் இருக்கிறேன். = I am in Chennai.
+- நான் தினமும் வேலைக்குப் போகிறேன். = I go to work every day.
+- எனக்கு காபி பிடிக்கும், ஆனால் பால் பிடிக்காது. = I like coffee, but I do not like milk.
+- நான் நேற்று தோசை சாப்பிட்டேன். = I ate dosa yesterday.
+? Where is Ravi? = In Chennai | At school | In a hospital
+? What does he do every day? = Goes to work | Drinks milk | Goes to school
+? What does he not like? = Milk | Coffee | Dosa
+? When did he eat dosa? = Yesterday | Today | Every day

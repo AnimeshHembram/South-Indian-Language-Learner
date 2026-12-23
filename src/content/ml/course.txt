@@ -1,0 +1,194 @@
+== greetings | Greetings | നമസ്കാരം | Greet someone, give your name and ask how they are
++ നമസ്കാരം = hello ; Respectful, for any time of day.
++ നന്ദി = thank you
++ അതെ = yes
++ അല്ല = no (it is not that)
++ ഇല്ല = no (there is none)
++ ശരി = okay
++ ക്ഷമിക്കണം = sorry, excuse me ; Formal.
++ ഞാൻ = I
++ നിങ്ങൾ = you ; Polite with most people. With elders, people often use a name or family word instead.
++ പേര് = name
+> എന്റെ പേര് രവി = My name is Ravi ; Also എന്റെ പേര് രവി എന്നാണ്.
+> നിങ്ങളുടെ പേര് എന്താണ്? = What is your name? ; spoken: പേരെന്താ?
+> നിങ്ങൾക്ക് സുഖമാണോ? = Are you well? ; The usual way to ask how someone is.
+> എനിക്ക് സുഖമാണ് = I am well
+! "Is" joins on at the end
+Unlike its neighbours, Malayalam does have a word for "is": ആണ്. It usually joins the word before it. എന്ത് (what) and ആണ് (is) become എന്താണ്. It can be left out in short statements such as a name.
+! Two kinds of "no"
+അല്ല denies what something is: "it is not that". ഇല്ല says that something is absent or did not happen: "there is none".
+@ Meeting someone new
+- നമസ്കാരം = Hello
+* നമസ്കാരം = Hello
+- നിങ്ങളുടെ പേര് എന്താണ്? = What is your name?
+* എന്റെ പേര് രവി = My name is Ravi
+- നിങ്ങൾക്ക് സുഖമാണോ? = Are you well?
+* എനിക്ക് സുഖമാണ് = I am well
+
+== family | Family | കുടുംബം | Introduce the people in your family
++ അമ്മ = mother
++ അച്ഛൻ = father
++ ചേട്ടൻ = elder brother ; Words for family differ between communities and regions.
++ അനിയൻ = younger brother
++ ചേച്ചി = elder sister
++ അനിയത്തി = younger sister
++ സുഹൃത്ത് = friend
++ വീട് = house
++ ഇത് = this
++ അത് = that
+> ഇത് എന്റെ വീടാണ് = This is my house
+> അത് എന്റെ അച്ഛനാണ് = That is my father
+> അവൾ എന്റെ അനിയത്തിയാണ് = She is my younger sister
+> ഇത് ആരാണ്? = Who is this? ; spoken: ഇതാരാ?
+! Joining ആണ്
+The sound at the join depends on the word. വീട് gives വീടാണ്. അച്ഛൻ gives അച്ഛനാണ്. After a word ending in -ഇ a യ appears: അനിയത്തിയാണ്.
+! Near, far and which
+ഇ points to something near, അ to something far, and എ asks. So ഇത് is this, അത് is that, ഏത് is which. ഇവിടെ is here, അവിടെ is there, എവിടെ is where.
+
+== food | Food and drink | ഭക്ഷണം | Ask for what you want and refuse politely
++ ചോറ് = cooked rice
++ വെള്ളം = water
++ പാൽ = milk
++ പഴം = fruit, banana
++ കാപ്പി = coffee
++ ദോശ = dosa
++ ഉപ്പ് = salt
++ വേണം = want, need
++ വേണ്ട = do not want
++ കഴിക്കുക = to eat
++ കുടിക്കുക = to drink
+> എനിക്ക് വെള്ളം വേണം = I want water
+> എനിക്ക് കാപ്പി വേണ്ട = I do not want coffee
+> ഞാൻ ചോറ് കഴിക്കുന്നു = I am eating rice ; In conversation, often ഞാൻ ചോറ് കഴിക്കുകയാണ്.
+> നിങ്ങൾ ചോറ് കഴിക്കുമോ? = Do you eat rice? ; Also "Will you eat rice?"
+! Wanting happens "to me"
+With വേണം the person who wants takes an ending meaning "to". ഞാൻ (I) becomes എനിക്ക് (to me), and നിങ്ങൾ becomes നിങ്ങൾക്ക്.
+! The verb comes last
+The normal order is subject, object, verb: I, rice, eat. End with -ഓ to ask a yes-or-no question: കഴിക്കും, കഴിക്കുമോ.
+@ At a food stall
+- എന്താ വേണ്ടത്? = What would you like?
+* എനിക്ക് ദോശ വേണം = I want dosa
+- കാപ്പി വേണോ? = Do you want coffee?
+* എനിക്ക് കാപ്പി വേണ്ട = I do not want coffee
+- ശരി = Okay
+* നന്ദി = Thank you
+
+== numbers | Numbers and prices | അക്കങ്ങൾ | Count to ten and ask what something costs
++ ഒന്ന് = one
++ രണ്ട് = two
++ മൂന്ന് = three
++ നാല് = four
++ അഞ്ച് = five
++ ആറ് = six
++ ഏഴ് = seven
++ എട്ട് = eight
++ ഒമ്പത് = nine ; Also written ഒൻപത്.
++ പത്ത് = ten
+> ഇതിന് എത്ര രൂപയാണ്? = How many rupees is this? ; spoken: ഇതിനെത്രയാ?
+> ഇതിന് പത്ത് രൂപയാണ് = This is ten rupees
+> എനിക്ക് രണ്ട് ദോശ വേണം = I want two dosas
+> എനിക്ക് മൂന്ന് പഴം വേണം = I want three bananas
+! No plural needed after a number
+Plurals usually end in -കൾ or -ങ്ങൾ: പഴം, പഴങ്ങൾ. After a number, things normally stay singular: രണ്ട് ദോശ, two dosas.
+! The short final sound
+Many words end in a very short "u" shown by the mark ് at the end: രണ്ട്, പത്ത്. This course writes it ŭ. Your lips stay relaxed, unlike a full ഉ.
+
+== daily | Everyday actions | എന്നും | Say what you do and where you are going
++ വരുക = to come ; Also written വരിക.
++ പോകുക = to go
++ പഠിക്കുക = to study, learn
++ എഴുതുക = to write
++ സംസാരിക്കുക = to speak
++ കാണുക = to see
++ ഉറങ്ങുക = to sleep
++ ജോലി = work, job
++ എന്നും = every day
+> ഞാൻ മലയാളം പഠിക്കുന്നു = I am studying Malayalam
+> ഞാൻ എന്നും ചോറ് കഴിക്കും = I eat rice every day
+~ എന്നും ഞാൻ ചോറ് കഴിക്കും
+> അവൾ സംസാരിക്കുന്നു = She is speaking
+> നിങ്ങൾ എവിടെ പോകുന്നു? = Where are you going? ; spoken: എവിടെ പോവാ?
+> ഞാൻ ജോലിക്ക് പോകുന്നു = I am going to work
+! One verb form for everyone
+Malayalam verbs do not change with the person. I, you, she and they all use സംസാരിക്കുന്നു. That is why the word for the person usually stays in the sentence.
+! Now or as a habit
+Swap the final -ുക for -ുന്നു to describe now: പഠിക്കുക, പഠിക്കുന്നു. Use -ും for habits and the future: കഴിക്കും, eats or will eat.
+
+== places | Places and directions | സ്ഥലങ്ങൾ | Ask where something is and say where you are
++ കട = shop
++ സ്കൂൾ = school
++ ആശുപത്രി = hospital
++ സ്റ്റേഷൻ = station
++ വഴി = way, road
++ എവിടെ = where
++ ഇവിടെ = here
++ അവിടെ = there
++ ഇടത് = left
++ വലത് = right
+> കട എവിടെയാണ്? = Where is the shop? ; spoken: കട എവിടെയാ?
+> സ്കൂൾ അവിടെയാണ് = The school is there
+> റെയിൽവേ സ്റ്റേഷൻ എവിടെയാണ്? = Where is the railway station?
+> ഞാൻ കടയിലേക്ക് പോകുന്നു = I am going to the shop
+> ഞാൻ കൊച്ചിയിലാണ് = I am in Kochi
+! Endings instead of "to", "in" and "from"
+Malayalam puts these meanings on the end of the noun. -ഇൽ is in: കൊച്ചിയിൽ. -ഇലേക്ക് is to a place: കടയിലേക്ക്. -ഇൽ നിന്ന് is from: കൊച്ചിയിൽ നിന്ന്.
+@ Finding the station
+* ക്ഷമിക്കണം = Excuse me
+- പറയൂ = Yes, tell me
+* റെയിൽവേ സ്റ്റേഷൻ എവിടെയാണ്? = Where is the railway station?
+- അവിടെയാണ് = It is there
+* നന്ദി = Thank you
+
+== time | Time and tense | സമയം | Talk about yesterday, today and tomorrow
++ ഇന്ന് = today
++ ഇന്നലെ = yesterday
++ നാളെ = tomorrow
++ ഇപ്പോൾ = now ; spoken: ഇപ്പൊ
++ രാവിലെ = morning
++ വൈകുന്നേരം = evening
++ രാത്രി = night
++ ദിവസം = day
++ മണി = o'clock ; Also means bell.
++ എപ്പോൾ = when ; spoken: എപ്പൊ
+> ഞാൻ ഇന്നലെ ചോറ് കഴിച്ചു = I ate rice yesterday
+~ ഇന്നലെ ഞാൻ ചോറ് കഴിച്ചു
+> ഞാൻ നാളെ വരും = I will come tomorrow
+~ നാളെ ഞാൻ വരും
+> നിങ്ങൾ എപ്പോൾ വരും? = When will you come?
+> ഇപ്പോൾ സമയം എത്രയായി? = What time is it now?
+> ഞാൻ ഇന്നലെ കടയിൽ പോയി = I went to the shop yesterday
+~ ഇന്നലെ ഞാൻ കടയിൽ പോയി
+! Past and future
+The future ends in -ും: വരും, will come. The past is less regular and is best learned with each verb: കഴിച്ചു ate, പോയി went, വന്നു came. Neither changes with the person.
+
+== likes | Likes, reasons and "not" | ഇഷ്ടം | Say what you like, what you know and what you did not do
++ എന്തുകൊണ്ട് = why ; spoken: എന്താ
++ കാരണം = because
++ അറിയാം = know
++ അറിയില്ല = do not know
++ മനസ്സിലായി = understood
++ ഇഷ്ടമാണ് = like
++ ഇഷ്ടമല്ല = do not like
++ പക്ഷേ = but
++ കുറച്ച് = a little
+> എനിക്ക് കുറച്ച് മലയാളം അറിയാം = I know a little Malayalam
+> എനിക്ക് മനസ്സിലായില്ല = I did not understand
+> ഞാൻ ചോറ് കഴിക്കില്ല = I do not eat rice ; Also "I will not eat rice".
+> ഞാൻ ഇന്നലെ ചോറ് കഴിച്ചില്ല = I did not eat rice yesterday
+~ ഇന്നലെ ഞാൻ ചോറ് കഴിച്ചില്ല
+> നിങ്ങൾ എന്തുകൊണ്ട് കഴിച്ചില്ല? = Why did you not eat?
+> എനിക്ക് കാപ്പി ഇഷ്ടമാണ്, പക്ഷേ പാൽ ഇഷ്ടമല്ല = I like coffee, but I do not like milk
+! Saying "not"
+ഇല്ല joins the end of the verb. From the past: കഴിച്ചു, കഴിച്ചില്ല, did not eat. For habits and the future: കഴിക്കില്ല, does not or will not eat.
+! Knowing and liking
+Like വേണം, these happen "to me", so begin with എനിക്ക്, not ഞാൻ.
+# Ravi's day | രവി
+- എന്റെ പേര് രവി. = My name is Ravi.
+- ഞാൻ കൊച്ചിയിലാണ്. = I am in Kochi.
+- ഞാൻ എന്നും ജോലിക്ക് പോകും. = I go to work every day.
+- എനിക്ക് കാപ്പി ഇഷ്ടമാണ്, പക്ഷേ പാൽ ഇഷ്ടമല്ല. = I like coffee, but I do not like milk.
+- ഞാൻ ഇന്നലെ ദോശ കഴിച്ചു. = I ate dosa yesterday.
+? Where is Ravi? = In Kochi | At school | In a hospital
+? What does he do every day? = Goes to work | Drinks milk | Goes to school
+? What does he not like? = Milk | Coffee | Dosa
+? When did he eat dosa? = Yesterday | Today | Every day
